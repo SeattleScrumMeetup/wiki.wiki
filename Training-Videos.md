@@ -1,1 +1,1 @@
-[Scrum Training Series] <p>(http://scrumtrainingseries.com/)</p>
+* [Scrum Training Series](http://scrumtrainingseries.com/)
