@@ -1,4 +1,5 @@
-[Scrum] (https://www.scrum.org/)
+[Scrum]
+(https://www.scrum.org/)
 
 [Agile Manifesto] (http://agilemanifesto.org/)
 
