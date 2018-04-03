@@ -1,4 +1,4 @@
-[Scrum] <p>(https://www.scrum.org/)</p>
+[Scrum](https://www.scrum.org/)
 
 
 [Agile Manifesto] <p>(http://agilemanifesto.org/)</p>
