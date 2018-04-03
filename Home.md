@@ -4,7 +4,7 @@
 
 ## About this Wiki
 
-The organizers are building out this wiki to be a great resource for learning Scrum & Agile.
+The organizers are building out this wiki to be a great resource for learning Scrum & Agile, both for the first time and for experts to perfect their craft.
 
 You can also join our Github team to help!  Please signup for a Github account and email jburk@seattlescrummeetup.com to request that your account be added to our organization in Github.
 
