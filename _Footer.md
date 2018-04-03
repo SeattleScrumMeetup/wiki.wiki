@@ -1,1 +1,1 @@
-Copyright 2018 Seattle Scrum Meetup  -   www.seattlescrummeetup.com
+Copyright 2018 Seattle Scrum Meetup  -   www.seattlescrummeetup.com  -   This wiki is for educational purposes.
