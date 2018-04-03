@@ -12,6 +12,6 @@ You can also join our Github team to help!  Please signup for a Github account a
 
 * [[Introduction to Scrum|Introduction-to-Scrum]]
 * [[Training Videos|Training-Videos]]
-* [[Books to Read|Books-about-Scrum-\&-Agile]]
+* [[Books to Read|Books-about-Scrum-&amp;-Agile]]
 * [[Web-based Resources|Web-based-Resources]]
-* [[Scrum & Agile Tools|Tools-for-Scrum-\&-Agile]]
+* [[Scrum & Agile Tools|Tools-for-Scrum-&amp;-Agile]]
