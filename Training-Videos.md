@@ -1,1 +1,1 @@
-Coming soon!
+[Scrum Training Series] <p>(http://scrumtrainingseries.com/)</p>
