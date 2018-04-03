@@ -1,4 +1,4 @@
-[Scrum](https://www.scrum.org/)
+[Scrum](https://www.scrum.org/) - this is the main site for Scrum
 
 
 [Agile Manifesto] <p>(http://agilemanifesto.org/)</p>
