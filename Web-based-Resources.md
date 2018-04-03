@@ -1,8 +1,7 @@
-[Scrum](https://www.scrum.org/) - this is the main site for Scrum
+## Scrum Resources
 
-
-[Agile Manifesto] <p>(http://agilemanifesto.org/)</p>
-
+* [Scrum](https://www.scrum.org/)
+* [Agile Manifesto](http://agilemanifesto.org/)
 
 [Scrum Reference Card] <p>(http://scrumreferencecard.com/scrum-reference-card/#About-Scrum)</p>
 
