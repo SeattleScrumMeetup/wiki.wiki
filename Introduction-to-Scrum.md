@@ -1,8 +1,1 @@
-Agile is the philosophy
-
-[Agile Manifesto](http://www.agilemanifesto.com)
-
-
-Scrum is the Methodology
-
-[Scrum](http://www.scrum.org)
+1. Start with understanding that '''[Agile is the philosophy](http://seattlescrummeetup.com/the-agile-philosophy/)'''
