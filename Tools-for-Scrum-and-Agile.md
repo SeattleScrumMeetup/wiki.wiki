@@ -1,1 +1,5 @@
-Coming Soon!
+* [Visual Studio Team Services](http://www.visualstudio.com)
+* [Jira](https://www.atlassian.com/software/jira)
+* [PivotalTracker](https://www.pivotaltracker.com/)
+* [Taiga](https://taiga.io/)
+* [OpenProject](https://www.openproject.org/)
