@@ -1,0 +1,1 @@
+[Seattle Scrum Meetup](http://www.seattlescrummeetup.com)
