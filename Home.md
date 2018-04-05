@@ -28,5 +28,5 @@ The Seattle Scrum Meetup was revived in April 2018 and meets monthly at Orange S
 
 Want to get certified?  Check out these two excellent local Scrum Trainers who we have used in the past.
 
-* [Mitch Lacey](www.mitchlacey.com)
-* [Michael James](seattlescrumtraining.com)
+* [Mitch Lacey](http://www.mitchlacey.com)
+* [Michael James](http://seattlescrumtraining.com)
