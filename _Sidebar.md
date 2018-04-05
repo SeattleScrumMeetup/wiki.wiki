@@ -1,1 +1,1 @@
-[Seattle Scrum Meetup](http://www.seattlescrummeetup.com)
+**[Seattle Scrum Meetup](http://www.seattlescrummeetup.com)**
