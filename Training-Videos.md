@@ -1,4 +1,4 @@
 ## Scrum Training
 
-* [Intro To Scrum](https://youtu.be/BOKwK0KZc9k) (James Burk @ Eastside Agile Scrum Meetup - Dec 2017)
+* [Seattle Scrum Meetup Videos](https://www.youtube.com/channel/UC_4ZYmisfzhZXxoyjfiCOvw?view_as=subscriber)
 * [Scrum Training Series](http://scrumtrainingseries.com/)
