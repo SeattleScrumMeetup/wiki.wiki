@@ -7,3 +7,5 @@
 * [Scrum and XP from the Trenches by Henrik Kniberg](https://www.infoq.com/minibooks/scrum-xp-from-the-trenches-2)
 
 * [Scrum Framework by Scrum Inc.](https://www.scruminc.com/scrum-framework/)
+
+* [Phoenix Project](https://soundcloud.com/itrevolution/sets/the-phoenix-project-part-2)
