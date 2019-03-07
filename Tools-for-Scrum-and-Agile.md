@@ -1,4 +1,4 @@
-* [Visual Studio Team Services](http://www.visualstudio.com)
+* [Azure DevOps](http://dev.azure.com)
 * [Jira](https://www.atlassian.com/software/jira)
 * [PivotalTracker](https://www.pivotaltracker.com/)
 * [Taiga](https://taiga.io/)
