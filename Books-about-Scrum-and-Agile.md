@@ -1,5 +1,7 @@
 New Items!
 
+* Conscious Business by Fred Kaufman
+
 * [User Story Mapping by Jeff Patton](https://www.jpattonassociates.com/user-story-mapping/)
 
 * [When by Daniel Pink](https://www.danpink.com/books/when/)
