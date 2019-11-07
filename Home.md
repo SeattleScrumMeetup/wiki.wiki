@@ -18,7 +18,7 @@ You can also join our Github team to help!  Please signup for a Github account a
 
 ## About the Meetup
 
-The Seattle Scrum Meetup was revived in April 2018 and meets monthly at Orange Studios in Redmond on the 1st Wednesday of each month at 6pm.
+The Seattle Scrum Meetup was revived in April 2018 and meets monthly on the 1st Wednesday of each month at 6pm.  Check our meetup page for exact location and schedule!
 
 * [Main Website](http://seattlescrummeetup.com)
 * [Meetup Page on Meetup.com](https://www.meetup.com/Seattle-Scrum-Meetup/)
